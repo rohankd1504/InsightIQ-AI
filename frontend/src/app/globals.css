@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0f19;
+  --surface: #111827;
+  --surface-elevated: #172033;
+  --border: #1f2937;
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --accent-soft: rgba(99, 102, 241, 0.14);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 2px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
+}
+
+/* High-contrast Recharts tooltip styling for dark theme across all pages */
+.recharts-default-tooltip {
+  background-color: rgba(15, 23, 42, 0.97) !important;
+  border: 1px solid rgba(99, 102, 241, 0.45) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55) !important;
+  padding: 8px 12px !important;
+}
+
+.recharts-tooltip-label {
+  color: #a5b4fc !important;
+  font-weight: 600 !important;
+  margin-bottom: 2px !important;
+}
+
+.recharts-tooltip-item {
+  color: #f8fafc !important;
+  font-weight: 500 !important;
+}

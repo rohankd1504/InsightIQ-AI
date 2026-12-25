@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+.neon
+
+# Python / Backend
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+backend/uploads/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+node_modules/
+.next/
+
+# Test & build caches
+.pytest_cache/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Internal audit & phase reports (kept locally, excluded from public repo)
+PROJECT_AUDIT.md
+SECURITY_AUDIT.md
+TESTING_GAPS.md
+IMPROVEMENT_ROADMAP.md
+GITHUB_READINESS_REPORT.md
+NEON_MIGRATION.md
+PHASE_*.md
+ADVANCED_*.md
+
+# OS / IDE
+.DS_Store
+*.log
