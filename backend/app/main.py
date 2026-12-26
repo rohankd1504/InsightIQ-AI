@@ -20,10 +20,20 @@ def _seed_sample_datasets():
         for item in catalog:
             exists = (
                 db.query(Dataset)
-                .filter(Dataset.is_sample == True, Dataset.original_filename == item["filename"])  # noqa: E712
+                .filter(
+                    Dataset.is_sample == True,  # noqa: E712
+                    Dataset.original_filename == item["filename"],
+                )
                 .first()
             )
-            if not exists:
+
+            if exists:
+                # Repair the path only when the existing file is unavailable.
+                # This preserves valid local paths and repairs paths on Render.
+                if not Path(exists.file_path).is_file():
+                    exists.file_path = item["path"]
+
+            else:
                 df = load_dataframe(item["path"])
                 ds = Dataset(
                     owner_id=None,
@@ -39,6 +49,7 @@ def _seed_sample_datasets():
                     columns_meta=extract_columns_meta(df),
                 )
                 db.add(ds)
+
         db.commit()
     finally:
         db.close()
