@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   applicationName: "InsightIQ AI",
+  authors: [{ name: "Rohan Dagade", url: "https://github.com/rohankd1504" }],
+  creator: "Rohan Dagade",
   keywords: [
     "InsightIQ AI",
     "data analytics",

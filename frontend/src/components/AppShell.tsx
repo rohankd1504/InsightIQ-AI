@@ -163,6 +163,20 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             Sign In / Register
           </button>
         )}
+
+        <p className="text-center text-[10px] text-gray-500 pt-0.5">
+          Built by{" "}
+          <span className="text-gray-400 font-medium">Rohan Dagade</span>
+          {" · "}
+          <a
+            href="https://github.com/rohankd1504/InsightIQ-AI"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-400 hover:text-indigo-300 underline-offset-2 hover:underline transition focus:outline-none focus:ring-1 focus:ring-indigo-400 rounded"
+          >
+            GitHub
+          </a>
+        </p>
       </div>
     </>
   );

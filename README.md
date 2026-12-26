@@ -2,6 +2,18 @@
 
 **InsightIQ AI** is a unified, AI-powered data analytics and machine learning web platform that takes users from raw dataset upload to automated preprocessing, exploratory data analysis, interactive visualizations, ML model comparison, SHAP explainability, and natural-language AI interpretation—all in one interface.
 
+## Live Demo
+
+- **Web App (Vercel):** [https://insight-iq-ai-two.vercel.app](https://insight-iq-ai-two.vercel.app)
+- **API Health (Render + Neon PostgreSQL):** [https://insightiq-ai-api-mijk.onrender.com/api/health](https://insightiq-ai-api-mijk.onrender.com/api/health)
+- **Source Code:** [github.com/rohankd1504/InsightIQ-AI](https://github.com/rohankd1504/InsightIQ-AI)
+
+> *Note: Hosted on free-tier infrastructure (Render Free sleeps when idle — the first request may take 30–60s to wake up).*
+
+## Author
+
+- **Rohan Dagade** — [GitHub](https://github.com/rohankd1504)
+
 ## Problem → Solution Mapping
 
 | Existing Problem | InsightIQ AI Module |
